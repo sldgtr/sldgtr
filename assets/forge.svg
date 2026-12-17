@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="410" viewBox="0 0 600 410" font-family="Arial,Noto Sans SC,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+ <svg x="10" width="590" height="410">
+ <rect x="0" y="0" width="590" height="410" fill="#242c30" />
+ <svg width="590" height="235"><pattern id="mesh" patternUnits="userSpaceOnUse" width="36" height="36"><path d="M0 36V0H36" fill="none" stroke="#ffffff17" stroke-width="2"/></pattern><rect x="0" y="0" width="600" height="266" fill="url(#mesh)" />
+ <linearGradient id="sight"><stop stop-color="#ff5028"/><stop offset="1" stop-color="#ff8c41" stop-opacity=".16"/></linearGradient>
+ <path d="M179 145L288 95L424 34H504V224H451L288 181Z" fill="url(#sight)" stroke="none" stroke-width="1"/>
+ <path d="M-5 72H108V36H288V95M288 181V260M108 36V216H288M288 36H504V108H610M504 108V260M396 216H504M0 180H108" fill="none" stroke="#dae0dc" stroke-width="9"/>
+ <path d="M288 181H376M288 95A86 86 0 0 1 374 181" fill="none" stroke="#ff5028" stroke-width="4"/>
+ <rect x="311" y="38" width="3" height="34" fill="#9ea8a9" /><rect x="329" y="38" width="3" height="34" fill="#9ea8a9" /><rect x="347" y="38" width="3" height="34" fill="#9ea8a9" /><rect x="365" y="38" width="3" height="34" fill="#9ea8a9" />
+ <circle cx="179" cy="145" r="21" fill="#22282a" stroke="white" stroke-width="4"/>
+ <path d="M172 135L192 145L172 155Z" fill="#ff5028" stroke="none" stroke-width="1"/>
+ <rect x="280" y="88" width="16" height="16" fill="#ff5028" /><rect x="280" y="173" width="16" height="16" fill="#ff5028" /></svg>
+ <text x="32" y="314" font-size="52" fill="#eef1ef" font-weight="900" letter-spacing="-2">FVTT Map Forge</text><text x="34" y="374" font-size="30" fill="#eef1ef" font-weight="600" >地图编辑</text>
+ <g transform="translate(514 276)"><path d="M0 26L26 0M2 0H26V24" fill="none" stroke="#ff5028" stroke-width="5"/></g>
+ </svg></svg>

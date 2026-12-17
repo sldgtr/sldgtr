@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="572" viewBox="0 0 650 572" font-family="Arial,Noto Sans SC,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif"><linearGradient id="steel" x2="1" y2=".3"><stop stop-color="#14191c"/><stop offset="1" stop-color="#30383d"/></linearGradient>
+ <pattern id="mesh" patternUnits="userSpaceOnUse" width="52" height="52"><path d="M0 52V0H52" fill="none" stroke="#ffffff0b" stroke-width="2"/></pattern><rect x="0" y="0" width="650" height="572" fill="url(#steel)" /><rect x="0" y="0" width="650" height="572" fill="url(#mesh)" />
+ <path d="M568 260H700V700H283Z" fill="#ff5028" stroke="none" stroke-width="1"/>
+ <path d="M548 260L263 700" fill="none" stroke="#ff5028" stroke-width="5"/><g transform="translate(582 36)"><path d="M0 26L26 0M2 0H26V24" fill="none" stroke="white" stroke-width="5"/></g><text x="38" y="115" font-size="110" fill="white" font-weight="900" letter-spacing="-5" stroke="white" stroke-width="2">gui-pilot</text><g transform="translate(39 200) scale(1.1)"><style>
+ @media (prefers-reduced-motion:no-preference){
+ .pointer{animation:seek 5s ease-in-out infinite}
+ .focus{animation:press 5s infinite}
+ @keyframes seek{0%,14%,42%,100%{transform:translate(0,0)}24%,27%{transform:translate(-68px,-68px)}}
+ @keyframes press{0%,46%,57%,100%{fill:#e5f3fc}49%,54%{fill:#9ed7ff}}
+ }
+ </style>
+ <rect x="4" y="11" width="520" height="265" fill="#0004" rx="12"/>
+ <rect x="0" y="0" width="520" height="265" fill="#f6f6f6" rx="11" stroke="#bfc4c9"/>
+ <rect x="1" y="1" width="518" height="49" fill="#e9edf2" rx="10"/>
+ <path d="M22 12H38L46 20V38H22Z" fill="white" stroke="#758397" stroke-width="1"/><rect x="27" y="26" width="14" height="3" fill="#2981bd" />
+ <text x="61" y="33" font-size="22" fill="#101418" font-weight="500" >另存为</text><path d="M477 16l17 17m0-17l-17 17" fill="none" stroke="#101418" stroke-width="2"/>
+ <text x="21" y="93" font-size="21" fill="#101418" font-weight="500" >文件名(N)</text><rect x="137" y="66" width="359" height="39" fill="white" stroke="#a6a8ac" rx="4"/><text x="150" y="93" font-size="20" fill="#101418" font-weight="500" >map.png</text><path d="M466 83l7 7 7-7" fill="none" stroke="#101418" stroke-width="2"/><text x="21" y="143" font-size="21" fill="#101418" font-weight="500" >保存类型</text><rect x="137" y="116" width="359" height="39" fill="white" stroke="#a6a8ac" rx="4"/><text x="150" y="143" font-size="20" fill="#101418" font-weight="500" >PNG 图片 (*.png)</text><path d="M466 133l7 7 7-7" fill="none" stroke="#101418" stroke-width="2"/>
+ <path d="M0 173H520" fill="none" stroke="#ddd" stroke-width="1"/>
+ <rect x="202" y="194" width="134" height="49" fill="#e5f3fc" class="focus" stroke="#0078d4" stroke-width="3" rx="6"/>
+ <rect x="360" y="194" width="134" height="49" fill="white" stroke="#babdc1" rx="6"/>
+ <text x="232" y="227" font-size="22" fill="#101418" font-weight="500" >保存(S)</text><text x="404" y="227" font-size="22" fill="#101418" font-weight="500" >取消</text>
+ <rect x="391" y="53" width="48" height="32" fill="#101418" rx="5" stroke="white" stroke-width="2"/><text x="415" y="77" font-size="23" fill="white" font-weight="800" text-anchor="middle">e5</text><rect x="391" y="103" width="48" height="32" fill="#101418" rx="5" stroke="white" stroke-width="2"/><text x="415" y="127" font-size="23" fill="white" font-weight="800" text-anchor="middle">e6</text><rect x="175" y="178" width="48" height="32" fill="#e83b0c" rx="5" stroke="white" stroke-width="2"/><text x="199" y="202" font-size="23" fill="white" font-weight="800" text-anchor="middle">e7</text><rect x="336" y="178" width="48" height="32" fill="#101418" rx="5" stroke="white" stroke-width="2"/><text x="360" y="202" font-size="23" fill="white" font-weight="800" text-anchor="middle">e8</text>
+ <g transform="translate(295 224)"><g class="pointer"><path d="M0 0L1 43L12 32L21 51L30 47L21 29H37Z" fill="#101418" stroke="white" stroke-width="3"/></g></g></g><text x="39" y="174" font-size="28" fill="#c9d3d8" font-weight="700" letter-spacing="2">WINDOWS / MCP</text><text x="492" y="545" font-size="24" fill="#101418" font-weight="600" >操作示意</text></svg>

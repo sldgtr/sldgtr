@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="410" viewBox="0 0 600 410" font-family="Arial,Noto Sans SC,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+ <svg x="0" width="590" height="410">
+ <rect x="0" y="0" width="590" height="410" fill="#d6e1e4" />
+ <svg width="590" height="235"><g transform="translate(0 3)">
+ <path d="M-45 194L530 50M31 250L631 103M-30 102L549 234M80 49L634 175" fill="none" stroke="#b3c2c8" stroke-width="2"/>
+ <path d="M145 89l288 66" fill="none" stroke="#728590" stroke-width="1"/><path d="M145 106l288 66" fill="none" stroke="#728590" stroke-width="1"/><path d="M145 123l288 66" fill="none" stroke="#728590" stroke-width="1"/><path d="M145 140l288 66" fill="none" stroke="#728590" stroke-width="1"/><path d="M145 157l288 66" fill="none" stroke="#728590" stroke-width="1"/>
+ <g transform="translate(58 57)">
+ <path d="M0 0L122 28V117L0 89Z" fill="#35454e" stroke="#101418" stroke-width="4"/>
+ <path d="M9 9L113 33V105L9 82Z" fill="#e3ebee" stroke="none" stroke-width="1"/>
+ <path d="M54 103V119L22 126L85 141L111 134L69 124V107Z" fill="#101418" stroke="none" stroke-width="1"/>
+ <path d="M20 27L101 45M20 38L73 50M20 49L51 56" fill="none" stroke="#80939c" stroke-width="4"/>
+ <path d="M21 61L43 66V75L21 70Z" fill="#ff5028" stroke="none" stroke-width="1"/></g><g transform="translate(401 45)">
+ <path d="M0 0L122 28V117L0 89Z" fill="#35454e" stroke="#101418" stroke-width="4"/>
+ <path d="M9 9L113 33V105L9 82Z" fill="#e3ebee" stroke="none" stroke-width="1"/>
+ <path d="M54 103V119L22 126L85 141L111 134L69 124V107Z" fill="#101418" stroke="none" stroke-width="1"/>
+ <path d="M20 27L101 45M20 38L73 50M20 49L51 56" fill="none" stroke="#80939c" stroke-width="4"/>
+ <path d="M21 61L43 66V75L21 70Z" fill="#ff5028" stroke="none" stroke-width="1"/></g>
+ <path d="M161 130L350 85H397M185 166H248L429 121" fill="none" stroke="#101418" stroke-width="5"/>
+ <path d="M395 72L416 85L395 98ZM190 152L169 166L190 180Z" fill="#101418" stroke="none" stroke-width="1"/>
+ <path d="M262 95L295 87L312 101L279 109ZM293 147L326 139L343 153L310 161Z" fill="#ff5028" stroke="none" stroke-width="1"/>
+ </g></svg>
+ <text x="32" y="314" font-size="56" fill="#101418" font-weight="900" letter-spacing="-2">NexDesk</text><text x="34" y="374" font-size="30" fill="#101418" font-weight="600" >远程联机</text>
+ <g transform="translate(514 276)"><path d="M0 26L26 0M2 0H26V24" fill="none" stroke="#101418" stroke-width="5"/></g>
+ </svg></svg>
