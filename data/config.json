@@ -1,0 +1,85 @@
+{
+  "handle": "sldgtr",
+  "xHandle": "bbdgtr",
+  "xUrl": "https://x.com/bbdgtr",
+  "displayName": "卑鄙的狗头人",
+  "location": "Hangzhou",
+  "mottoLatin": "Usus magister est optimus.",
+  "mottoZh": "自己天天用的轮子，才顺手。",
+  "latelyZh": "最近在磨 Koto（言成）——给普通人用的桌面端「许愿式」工作台。",
+  "latelyEn": "Lately: polishing Koto — a desktop workbench turning plain wishes into working tools.",
+  "works": [
+    {
+      "num": "i.",
+      "slug": "gui-pilot",
+      "name": "gui-pilot",
+      "url": "https://github.com/sldgtr/gui-pilot",
+      "tag": "MCP · DSH",
+      "descZh": "让 AI 在 Windows 后台静默点窗口、读界面，不抢你的鼠标和焦点。",
+      "descZhNarrow": [
+        "让 AI 在 Windows 后台静默点窗口、读界面，",
+        "不抢你的鼠标和焦点。"
+      ],
+      "descEn": "Background Windows desktop automation via UIA, OCR & CDP — without stealing your cursor."
+    },
+    {
+      "num": "ii.",
+      "slug": "nexdesk",
+      "name": "nexdesk",
+      "url": "https://github.com/sldgtr/nexdesk",
+      "tag": "Remote · LAN",
+      "descZh": "自建 Windows 高刷远控与异地虚拟局域网联机，顺手给 AI 留了原生控制口。",
+      "descZhNarrow": [
+        "自建 Windows 高刷远控与异地虚拟局域网联机，",
+        "顺手给 AI 留了原生控制口。"
+      ],
+      "descEn": "Self-hosted high-refresh Windows remote desktop, EasyTier gaming LAN & AI-native MCP control."
+    },
+    {
+      "num": "iii.",
+      "slug": "goal-tools",
+      "name": "goal-tools",
+      "url": "https://github.com/sldgtr/goal-tools",
+      "tag": "Agent · Hook",
+      "descZh": "盯着 Agent 把长任务跑完的跨端挂机套件，防中途偷懒停工。",
+      "descZhNarrow": [
+        "盯着 Agent 把长任务跑完的跨端挂机套件，",
+        "防中途偷懒停工。"
+      ],
+      "descEn": "Autonomous goal & deadline guardrails for Codex, Claude Code, OpenCode & DeepSeek Harness."
+    },
+    {
+      "num": "iv.",
+      "slug": "voice-bridge",
+      "name": "voice-bridge",
+      "url": "https://github.com/sldgtr/voice-bridge",
+      "tag": "Win · Web · Android",
+      "descZh": "电脑、网页和手机之间的双向实时语音同传与字幕桥。",
+      "descZhNarrow": [
+        "电脑、网页和手机之间的双向实时语音同传与字幕桥。"
+      ],
+      "descEn": "Cross-device bidirectional live voice translation and captioning bridge."
+    },
+    {
+      "num": "v.",
+      "slug": "fvtt-map-forge",
+      "name": "fvtt-map-forge",
+      "url": "https://github.com/sldgtr/fvtt-map-forge",
+      "tag": "Foundry VTT",
+      "descZh": "跑团主持人的离线地图、墙体网格编辑与冒险模组 PDF 审校台。",
+      "descZhNarrow": [
+        "跑团主持人的离线地图、墙体网格编辑与",
+        "冒险模组 PDF 审校台。"
+      ],
+      "descEn": "Offline desktop workbench for Foundry VTT maps, walls, grids & adventure PDF review."
+    }
+  ],
+  "chips": [
+    { "slug": "wechat-chat-mcp", "name": "wechat-chat-mcp", "url": "https://github.com/sldgtr/wechat-chat-mcp" },
+    { "slug": "qq-group-files-mcp", "name": "qq-group-files-mcp", "url": "https://github.com/sldgtr/qq-group-files-mcp" },
+    { "slug": "colab-comfyui-mcp", "name": "colab-comfyui-mcp", "url": "https://github.com/sldgtr/colab-comfyui-mcp" },
+    { "slug": "dsh-gui-pilot", "name": "dsh-gui-pilot", "url": "https://github.com/sldgtr/dsh-gui-pilot" },
+    { "slug": "dsh-goal-tools", "name": "dsh-goal-tools", "url": "https://github.com/sldgtr/dsh-goal-tools" },
+    { "slug": "dsh-qq-group-files", "name": "dsh-qq-group-files", "url": "https://github.com/sldgtr/dsh-qq-group-files" }
+  ]
+}

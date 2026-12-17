@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img" aria-label="Hangzhou · 卑鄙的狗头人 · X @bbdgtr">
+  <title>卑鄙的狗头人 · X @bbdgtr</title>
+  
+  <line x1="12" y1="18" x2="888" y2="18" stroke="#30363d" stroke-width="1"/>
+  <text x="12" y="44" font-size="13" fill="#6e7681" font-family="Georgia,'Times New Roman','LXGW WenKai','LXGW WenKai GB','Noto Serif CJK SC','Source Han Serif SC','Songti SC',STSong,'PingFang SC','Microsoft YaHei',serif">
+    <tspan font-style="italic" font-family="Georgia,'Times New Roman',serif">Hangzhou</tspan>
+    <tspan dx="6" fill="#e3a347">·</tspan>
+    <tspan dx="6">卑鄙的狗头人</tspan>
+  </text>
+  <text x="888" y="44" font-size="13" font-style="italic" text-anchor="end" fill="#6e7681" font-family="Georgia,'Times New Roman',serif">X @bbdgtr ↗</text>
+</svg>
