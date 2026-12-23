@@ -179,7 +179,7 @@ ${lang('[简体中文](./README.zh-CN.md)','[English](./README.md)')}
 
 <p>${picture('nex',lang('NexDesk · Remote desktop and mesh','NexDesk · 远控与组网'),'nexdesk')}${picture('forge',lang('FVTT Map Forge · Offline map editor','FVTT Map Forge · 离线地图编辑'),'fvtt-map-forge')}</p>
 
-${['video2skill','goal-tools','gui-pilot'].map(id=>'`npx @sldgtr/'+id+'`').join(' · ')}
+[video2skill](https://github.com/sldgtr/video2skill#readme) · [goal-tools](https://github.com/sldgtr/goal-tools#readme) · [gui-pilot](https://github.com/sldgtr/gui-pilot#readme)
 
 <details><summary><strong>${lang('More open-source tools &amp; plugins','更多开源工具与插件')}</strong></summary>
 <ul>

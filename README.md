@@ -10,7 +10,7 @@
 
 <p><a href="https://github.com/sldgtr/nexdesk"><picture><source media="(max-width: 760px)" srcset="./assets/nex-mobile.svg"><img width="50%" src="./assets/nex.svg" alt="NexDesk · Remote desktop and mesh"></picture></a><a href="https://github.com/sldgtr/fvtt-map-forge"><picture><source media="(max-width: 760px)" srcset="./assets/forge-mobile.svg"><img width="50%" src="./assets/forge.svg" alt="FVTT Map Forge · Offline map editor"></picture></a></p>
 
-`npx @sldgtr/video2skill` · `npx @sldgtr/goal-tools` · `npx @sldgtr/gui-pilot`
+[video2skill](https://github.com/sldgtr/video2skill#readme) · [goal-tools](https://github.com/sldgtr/goal-tools#readme) · [gui-pilot](https://github.com/sldgtr/gui-pilot#readme)
 
 <details><summary><strong>More open-source tools &amp; plugins</strong></summary>
 <ul>
