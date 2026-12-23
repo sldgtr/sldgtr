@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" font-family="Arial,Noto Sans SC,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="0" y="0" width="1200" height="350" fill="#101418" /><pattern id="mesh" patternUnits="userSpaceOnUse" width="40" height="40"><path d="M0 40V0H40" fill="none" stroke="#ffffff0b" stroke-width="2"/></pattern><rect x="0" y="0" width="1200" height="350" fill="url(#mesh)" /><rect x="0" y="0" width="10" height="350" fill="#ff5028" /><g transform="translate(1139 30)"><path d="M0 26L26 0M2 0H26V24" fill="none" stroke="#ff5028" stroke-width="5"/></g><text x="42" y="179" font-size="87" fill="#eef1ef" font-weight="900" letter-spacing="-3">video2skill</text><text x="46" y="245" font-size="28" fill="#ff5028" font-weight="700" letter-spacing="2">CLI · MCP · AGENT SKILLS</text><g transform="translate(582 62)"><style>@media (prefers-reduced-motion:no-preference){
+ .scan{animation:scrub 6s ease-in-out infinite}
+ @keyframes scrub{0%,100%{transform:translateX(0)}40%,60%{transform:translateX(106px)}80%{transform:translateX(-106px)}}}</style>
+ <path d="M0 163H308M0 178H308" fill="none" stroke="#87979f" stroke-width="2"/>
+ <rect x="0" y="184" width="2" height="14" fill="#87979f" /><rect x="13.8" y="184" width="2" height="7" fill="#87979f" /><rect x="27.6" y="184" width="2" height="7" fill="#87979f" /><rect x="41.400000000000006" y="184" width="2" height="7" fill="#87979f" /><rect x="55.2" y="184" width="2" height="7" fill="#87979f" /><rect x="69" y="184" width="2" height="14" fill="#87979f" /><rect x="82.80000000000001" y="184" width="2" height="7" fill="#87979f" /><rect x="96.60000000000001" y="184" width="2" height="7" fill="#87979f" /><rect x="110.4" y="184" width="2" height="7" fill="#87979f" /><rect x="124.2" y="184" width="2" height="7" fill="#87979f" /><rect x="138" y="184" width="2" height="14" fill="#87979f" /><rect x="151.8" y="184" width="2" height="7" fill="#87979f" /><rect x="165.60000000000002" y="184" width="2" height="7" fill="#87979f" /><rect x="179.4" y="184" width="2" height="7" fill="#87979f" /><rect x="193.20000000000002" y="184" width="2" height="7" fill="#87979f" /><rect x="207" y="184" width="2" height="14" fill="#87979f" /><rect x="220.8" y="184" width="2" height="7" fill="#87979f" /><rect x="234.60000000000002" y="184" width="2" height="7" fill="#87979f" /><rect x="248.4" y="184" width="2" height="7" fill="#87979f" /><rect x="262.2" y="184" width="2" height="7" fill="#87979f" /><rect x="276" y="184" width="2" height="14" fill="#87979f" /><rect x="289.8" y="184" width="2" height="7" fill="#87979f" /><rect x="303.6" y="184" width="2" height="7" fill="#87979f" /><g transform="translate(0 44)">
+  <rect x="0" y="0" width="96" height="80" fill="#43525c" />
+  <path d="M0 72L28 38L49 54L73 32L96 50V80H0Z" fill="#101418" stroke="none" stroke-width="1"/>
+  <circle fill="#eef1ef" cx="23" cy="19" r="8"/>
+  <path d="M48 80V119" fill="none" stroke="#eef1ef" stroke-width="2"/><rect x="43" y="114" width="10" height="10" fill="#ff5028" /></g><g transform="translate(106 44)">
+  <rect x="0" y="0" width="96" height="80" fill="#ff5028" />
+  <path d="M0 72L28 38L49 54L73 23L96 50V80H0Z" fill="#101418" stroke="none" stroke-width="1"/>
+  <circle fill="#eef1ef" cx="31" cy="19" r="8"/>
+  <path d="M48 80V119" fill="none" stroke="#eef1ef" stroke-width="2"/><rect x="43" y="114" width="10" height="10" fill="#ff5028" /></g><g transform="translate(212 44)">
+  <rect x="0" y="0" width="96" height="80" fill="#43525c" />
+  <path d="M0 72L28 38L49 54L73 14L96 50V80H0Z" fill="#101418" stroke="none" stroke-width="1"/>
+  <circle fill="#eef1ef" cx="39" cy="19" r="8"/>
+  <path d="M48 80V119" fill="none" stroke="#eef1ef" stroke-width="2"/><rect x="43" y="114" width="10" height="10" fill="#ff5028" /></g>
+ <g class="scan"><path d="M154 133V207M145 133H163L154 145Z" fill="#ff5028" stroke="#ff5028" stroke-width="4"/></g>
+ <path d="M328 111H387M367 90L388 111L367 132" fill="none" stroke="#ff5028" stroke-width="6"/>
+ <path d="M410 16H520L560 56V222H410Z" fill="#eef1ef" stroke="none" stroke-width="1"/><path d="M520 16V56H560Z" fill="#8ca0ab" stroke="none" stroke-width="1"/>
+ <text x="424" y="96" font-size="24" fill="#101418" font-weight="900" >SKILL.md</text>
+ <path d="M426 121H543M426 138H508M426 155H485M426 172H473" fill="none" stroke="#63717a" stroke-width="5"/>
+ <path d="M524 145L566 160Q566 213 524 232Q482 213 482 160Z" fill="#ff5028" stroke="#101418" stroke-width="4"/>
+ <path d="M503 184L520 201L546 171" fill="none" stroke="#101418" stroke-width="7"/></g></svg>

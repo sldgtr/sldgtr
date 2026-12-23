@@ -19,6 +19,6 @@
  <path d="M395 72L416 85L395 98ZM190 152L169 166L190 180Z" fill="#101418" stroke="none" stroke-width="1"/>
  <path d="M262 95L295 87L312 101L279 109ZM293 147L326 139L343 153L310 161Z" fill="#ff5028" stroke="none" stroke-width="1"/>
  </g></svg>
- <text x="32" y="378" font-size="79" fill="#101418" font-weight="900" letter-spacing="-2">NexDesk</text><text x="34" y="489" font-size="47" fill="#101418" font-weight="600" >远程联机</text>
+ <text x="32" y="378" font-size="79" fill="#101418" font-weight="900" letter-spacing="-2">NexDesk</text><text x="34" y="489" font-size="29" fill="#101418" font-weight="600" >144FPS REMOTE &amp; MESH · MCP</text>
  <g transform="translate(514 300)"><path d="M0 26L26 0M2 0H26V24" fill="none" stroke="#101418" stroke-width="5"/></g>
  </svg></svg>

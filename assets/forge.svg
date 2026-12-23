@@ -10,6 +10,6 @@
  <circle cx="179" cy="145" r="21" fill="#22282a" stroke="white" stroke-width="4"/>
  <path d="M172 135L192 145L172 155Z" fill="#ff5028" stroke="none" stroke-width="1"/>
  <rect x="280" y="88" width="16" height="16" fill="#ff5028" /><rect x="280" y="173" width="16" height="16" fill="#ff5028" /></svg>
- <text x="32" y="314" font-size="52" fill="#eef1ef" font-weight="900" letter-spacing="-2">FVTT Map Forge</text><text x="34" y="374" font-size="30" fill="#eef1ef" font-weight="600" >地图编辑</text>
+ <text x="32" y="314" font-size="52" fill="#eef1ef" font-weight="900" letter-spacing="-2">FVTT Map Forge</text><text x="34" y="374" font-size="25" fill="#eef1ef" font-weight="600" >OFFLINE TTRPG MAP WORKBENCH</text>
  <g transform="translate(514 276)"><path d="M0 26L26 0M2 0H26V24" fill="none" stroke="#ff5028" stroke-width="5"/></g>
  </svg></svg>
