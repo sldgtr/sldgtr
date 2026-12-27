@@ -160,6 +160,8 @@ function picture(name,alt,id){
  return id?link(id,img):img
 }
 const rows=[
+ ['Source-backed research notes','带出处的调研笔记','research-hub'],
+ ['Extract intent from examples','从示例中提炼意图','de-anchor'],
  ['Live call translation','通话翻译','voice-bridge'],
  ['ComfyUI on Colab','云端生图','colab-comfyui-mcp'],
  ['Chat history and group files','聊天记录与群文件','wechat-chat-mcp','qq-group-files-mcp'],

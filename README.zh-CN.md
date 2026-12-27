@@ -14,6 +14,8 @@
 
 <details><summary><strong>更多开源工具与插件</strong></summary>
 <ul>
+<li>带出处的调研笔记 — <a href="https://github.com/sldgtr/research-hub">research-hub</a></li>
+<li>从示例中提炼意图 — <a href="https://github.com/sldgtr/de-anchor">de-anchor</a></li>
 <li>通话翻译 — <a href="https://github.com/sldgtr/voice-bridge">voice-bridge</a></li>
 <li>云端生图 — <a href="https://github.com/sldgtr/colab-comfyui-mcp">colab-comfyui-mcp</a></li>
 <li>聊天记录与群文件 — <a href="https://github.com/sldgtr/wechat-chat-mcp">wechat-chat-mcp</a> · <a href="https://github.com/sldgtr/qq-group-files-mcp">qq-group-files-mcp</a></li>

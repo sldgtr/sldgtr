@@ -14,6 +14,8 @@
 
 <details><summary><strong>More open-source tools &amp; plugins</strong></summary>
 <ul>
+<li>Source-backed research notes — <a href="https://github.com/sldgtr/research-hub">research-hub</a></li>
+<li>Extract intent from examples — <a href="https://github.com/sldgtr/de-anchor">de-anchor</a></li>
 <li>Live call translation — <a href="https://github.com/sldgtr/voice-bridge">voice-bridge</a></li>
 <li>ComfyUI on Colab — <a href="https://github.com/sldgtr/colab-comfyui-mcp">colab-comfyui-mcp</a></li>
 <li>Chat history and group files — <a href="https://github.com/sldgtr/wechat-chat-mcp">wechat-chat-mcp</a> · <a href="https://github.com/sldgtr/qq-group-files-mcp">qq-group-files-mcp</a></li>
